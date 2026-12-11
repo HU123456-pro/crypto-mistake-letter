@@ -3,6 +3,8 @@
 // Craft note:
 // Warmth first, one lesson only (size so being wrong is an anecdote), and it
 // closes on the friendship rather than the market — coffee, not a chart.
+// The tuition/life-savings contrast reframes the loss as the cheap version
+// of the lesson, which is what a friend actually needs to hear first.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
